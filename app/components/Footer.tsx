@@ -1,0 +1,23 @@
+import Image from "next/image";
+
+export default function Footer() {
+  return (
+    <footer className="bg-background border-t border-border-subtle/50 py-12">
+      <div className="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-8">
+        <div className="relative h-48 md:h-28 w-72 md:w-96 flex-shrink-0">
+          <Image
+            src="/logo.png"
+            alt="Logo"
+            fill
+            className="object-contain object-left"
+            priority
+          />
+        </div>
+
+        <p className="font-sans text-[9px] font-semibold text-text-secondary tracking-wide uppercase opacity-75">
+          © {new Date().getFullYear()} - Tous droits réservés - SKYDEV.
+        </p>
+      </div>
+    </footer>
+  );
+}
