@@ -28,7 +28,7 @@ const educationHistory = [
 
 function handleDownload() {
   // Le chemin commence directement après le dossier "public"
-  const filePath = "/assets/CV_Fabrice_Ngoungoulou_Stage_Dev_V2.pdf";
+  const filePath = "/CV_Fabrice_Ngoungoulou_Stage_Dev_V2.pdf";
 
   const link = document.createElement("a");
   link.href = filePath;

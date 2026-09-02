@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "aquilasdev | Fullstack Dev & Tech Creator - Software Engineer",
+  title: "skydev | Fullstack Dev",
   description:
-    "Développeur Fullstack & concepteur de produits digitaux. Architectures robustes et applications web optimisées.",
+    "Développeur Fullstack. Architectures robustes et applications web optimisées.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="fr" className="scroll-smooth">
       <head>
@@ -20,7 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Toaster position="top-right" richColors />
+      </body>
     </html>
   );
 }

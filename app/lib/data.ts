@@ -54,6 +54,14 @@ export const projects: Project[] = [
     description:"",
     statLabel: "GAIN EN VISIBILITÉ",
   },
+  {
+    href: "",
+    image: "/gesta.png",
+    category: "APPLICATION WEB ·",
+    title: "GABON TELECOM",
+    description:"",
+    statLabel: "GESTION DE STAGE",
+  },
 ];
 
 export type VideoItem = {

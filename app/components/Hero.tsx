@@ -12,13 +12,11 @@ export default function Hero() {
         <div className="lg:col-span-7 space-y-8 text-left">
 
           <h1 className="font-sans text-4xl sm:text-5xl md:text-6xl font-extrabold text-on-surface leading-[1.08] tracking-tight reveal-from-left delay-100 [&_em]:font-serif [&_em]:italic [&_em]:font-normal [&_em]:text-primary">
-            Je développe <em>l&apos;architecture tech</em> qui propulse votre <em>croissance</em>.
+            Je bâtis des <em>applications web d&apos;élite</em> pour accélérer votre <em>croissance</em>.
           </h1>
 
-          <p className="text-text-secondary max-w-xl font-sans text-base md:text-lg leading-relaxed font-light reveal-from-left delay-200">
-            Développeur Fullstack &amp; concepteur de produits digitaux. Je conçois des architectures robustes et
-            des applications web optimisées pour convertir vos utilisateurs, maximiser les performances et
-            accompagner votre croissance.
+          <p className="text-text-secondary max-w-xl font-sans text-base md:text-lg leading-relaxed font-light text-justify reveal-from-left delay-200">
+            Je m&apos;appelle <strong>Fabrice NGOUNGOULOU</strong>, <strong>Développeur Fullstack & Concepteur Produit</strong>. Je conçois des architectures haute performance et des solutions web sur mesure, taillées pour captiver vos utilisateurs et booster vos revenus.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 pt-2 reveal-from-bottom delay-300">
@@ -28,7 +26,7 @@ export default function Hero() {
             >
               Démarrer un projet
             </Link>
-            
+
             <Link
               className="px-7 py-4 border border-on-surface/30 text-on-surface text-xs font-bold uppercase tracking-wider rounded hover:bg-surface-muted transition-all"
               href="#projects"

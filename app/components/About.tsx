@@ -18,20 +18,16 @@ export default function About() {
           <div className="lg:col-span-2 bento-card p-10 md:p-16 rounded-xl flex flex-col justify-between min-h-[380px] reveal-from-left delay-100">
             <div>
               <p className="font-sans text-[9px] uppercase font-bold tracking-widest text-text-secondary mb-4">
-                NGOUNGOULOU YACOUBAH FABRICE JUNIOR
+                FABRICE NGOUNGOULOU
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl text-on-surface leading-tight font-normal">
-                Développeur Full Stack passionné par les architectures logicielles fiables.
+                Concepteur d&apos;architectures logicielles scalables et d&apos;interfaces haute performance.
               </h2>
             </div>
             <div className="mt-8 space-y-6">
               <div className="h-[1px] w-full bg-border-subtle/80" />
-              <p className="text-text-secondary font-sans text-sm md:text-base font-light leading-relaxed">
-                Récemment diplômé en Génie Logiciel à l’Institut de Management et Sciences Appliquées (IMSA), 
-                j&apos;aborde le développement avec une vision globale : de l&apos;analyse du besoin métier 
-                jusqu&apos;à la livraison finale. D&apos;un naturel autonome et méthodique, je recherche 
-                aujourd&apos;hui un stage professionnel pour mettre mon esprit d&apos;analyse et ma capacité 
-                d&apos;adaptation au service d&apos;une équipe technique exigeante.
+              <p className="text-text-secondary font-sans text-sm md:text-base font-light leading-relaxed text-justify">
+                Diplômé en Génie Logiciel à l’IMSA, je transforme des problématiques complexes en produits digitaux fluides, sécurisés et performants. De la modélisation à la mise en production, j&apos;associe rigueur technique et vision produit pour concevoir des applications web taillées pour une croissance durable.
               </p>
             </div>
           </div>
@@ -42,9 +38,9 @@ export default function About() {
               <p className="font-sans text-[9px] uppercase font-bold tracking-widest text-text-secondary mb-6">
                 ÉCOSYSTÈME DE TRAVAIL
               </p>
-              <h3 className="font-sans text-lg font-bold text-on-surface mb-2">Technologies clés</h3>
-              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed">
-                Sélection de frameworks et langages maîtrisés au quotidien pour garantir vélocité et scalabilité.
+              <h3 className="font-sans text-lg font-bold text-on-surface mb-2">Stack &amp; Outils clés</h3>
+              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed text-justify">
+                Sélection rigoureuse des meilleurs frameworks et langages modernes pour garantir vélocité, robustesse et scalabilité.
               </p>
             </div>
             <div className="space-y-6 mt-8">
@@ -57,14 +53,13 @@ export default function About() {
           <div className="bento-card p-10 rounded-xl flex flex-col justify-between min-h-[240px] reveal-from-bottom delay-300">
             <div>
               <span className="material-symbols-outlined text-primary text-3xl mb-4">architecture</span>
-              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Vision Globale</h3>
-              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed">
-                Maîtrise de la modélisation (Merise, UML) et de la conception de bases de données relationnelles 
-                pour structurer des solutions solides dès la racine.
+              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Conception &amp; Architecture</h3>
+              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed text-justify">
+                Maîtrise avancée de la modélisation (Merise, UML) et optimisation des bases de données relationnelles pour poser des bases saines et pérennes.
               </p>
             </div>
             <div className="mt-4">
-              <span className="font-serif italic text-2xl text-primary">Analyse &amp; Conception</span>
+              <span className="font-serif italic text-2xl text-primary">Structure &amp; Précision</span>
             </div>
           </div>
 
@@ -72,29 +67,27 @@ export default function About() {
           <div className="bento-card p-10 rounded-xl flex flex-col justify-between min-h-[240px] reveal-from-top delay-400">
             <div>
               <span className="material-symbols-outlined text-primary text-3xl mb-4">task_alt</span>
-              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Autonomie &amp; Méthode</h3>
-              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed">
-                Habitué à livrer des projets complets de bout en bout (comme pour Gabon Télécom), 
-                j&apos;assure un cycle de développement rigoureux et sécurisé.
+              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Exécution End-to-End</h3>
+              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed text-justify">
+                Capacité éprouvée à piloter des projets complets du cahier des charges au déploiement, en garantissant un code propre et sécurisé.
               </p>
             </div>
             <div className="mt-4">
-              <span className="font-serif italic text-2xl text-on-surface">Rigueur technique</span>
+              <span className="font-serif italic text-2xl text-on-surface">Rigueur &amp; Impact</span>
             </div>
           </div>
 
-          {/* Loisirs & Soft Skills */}
+          {/* Discipline & Focus */}
           <div className="bento-card p-10 rounded-xl flex flex-col justify-between min-h-[240px] reveal-from-bottom-right delay-500">
             <div>
               <span className="material-symbols-outlined text-primary text-3xl mb-4">sports_martial_arts</span>
-              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Équilibre &amp; Focus</h3>
-              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed">
-                La pratique de la boxe chinoise et de la musique m&apos;inculquent une discipline et un sens 
-                du rythme qui se reflètent directement dans ma gestion de projets personnels.
+              <h3 className="font-sans text-base font-bold text-on-surface mb-2">Mindset &amp; Discipline</h3>
+              <p className="font-sans text-xs text-text-secondary font-light leading-relaxed text-justify">
+                La pratique des arts martiaux et de la musique forgés chez moi un sens aigu du détail, une grande capacité d&apos;adaptation et une recherche constante du dépassement.
               </p>
             </div>
             <div className="mt-4">
-              <span className="font-serif italic text-2xl text-on-surface">Discipline &amp; Passion</span>
+              <span className="font-serif italic text-2xl text-on-surface">Focus Résilience</span>
             </div>
           </div>
         </div>
