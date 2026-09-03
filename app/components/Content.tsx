@@ -110,7 +110,7 @@ function CtaButtons() {
   );
 }
 
-export default function EducationSection() {
+export default function Content() {
   return (
     <Reveal
       as="section"

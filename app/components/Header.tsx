@@ -25,9 +25,10 @@ export default function Header() {
                     <Link className="text-text-secondary hover:text-primary hover-underline transition-colors" href="#projects">
                         Réalisations
                     </Link>
-                    <Link className="text-text-secondary hover:text-primary hover-underline transition-colors" href="#content">
+                    
+                    {/* <Link className="text-text-secondary hover:text-primary hover-underline transition-colors" href="#conten">
                         Formations
-                    </Link>
+                    </Link> */}
 
                     <Link className="text-text-secondary hover:text-primary hover-underline transition-colors" href="#contact">
                         Contact

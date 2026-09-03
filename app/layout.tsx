@@ -4,9 +4,14 @@ import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
   title: "skydev | Fullstack Dev",
-  description:
-    "Développeur Fullstack. Architectures robustes et applications web optimisées.",
-};
+  description: "Développeur Fullstack. Architectures robustes et applications web optimisées.",
+  icons: {
+    icon: [
+      { url: '/ong.png', sizes: '', type: 'image/png' },
+    ],
+  }
+}
+
 
 export default function RootLayout({
   children,
