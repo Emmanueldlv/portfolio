@@ -10,7 +10,7 @@ import InteractiveBackground from "./components/InteractiveBackground";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-background text-on-surface">
+    <div className="min-h-screen flex flex-col bg-background text-on-surface overflow-x-clip">
       <InteractiveBackground />
       <Header />
       <div className="relative z-10 flex flex-col flex-grow">

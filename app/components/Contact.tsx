@@ -295,17 +295,17 @@ export default function Contact() {
   return (
     <Reveal
       as="section"
-      className="py-section-gap px-margin-mobile md:px-gutter bg-surface relative overflow-hidden"
+      className="py-16 md:py-24 lg:py-section-gap px-margin-mobile md:px-gutter bg-surface relative overflow-hidden"
       id="contact"
     >
-      <div className="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 w-full text-left">
+      <div className="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 w-full text-left">
         {/* Colonne d'informations */}
-        <div className="lg:col-span-5 flex flex-col justify-center space-y-8">
+        <div className="lg:col-span-5 flex flex-col justify-center space-y-8 min-w-0">
           <div className="space-y-4">
             <p className="font-sans text-[10px] font-bold uppercase tracking-widest text-primary">
               COLLABORONS ENSEMBLE
             </p>
-            <h2 className="reveal-title font-serif text-4xl sm:text-5xl text-on-surface font-normal leading-tight [&_em]:italic [&_em]:text-primary">
+            <h2 className="reveal-title font-serif text-3xl sm:text-4xl md:text-5xl text-on-surface font-normal leading-tight [&_em]:italic [&_em]:text-primary">
               Bâtissons votre <em>prochain produit</em>.
             </h2>
           </div>
@@ -320,16 +320,16 @@ export default function Contact() {
               className="flex items-center gap-5 group cursor-pointer"
               href="mailto:emmanuellebouma8@gmail.com"
             >
-              <div className="w-11 h-11 rounded border border-border-subtle flex items-center justify-center group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-all duration-300">
+              <div className="w-11 h-11 shrink-0 rounded border border-border-subtle flex items-center justify-center group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-all duration-300">
                 <span className="material-symbols-outlined text-sm pointer-events-none">
                   mail
                 </span>
               </div>
-              <div className="pointer-events-none">
+              <div className="pointer-events-none min-w-0">
                 <p className="font-sans text-[8px] font-bold text-text-secondary tracking-wider uppercase">
                   EMAIL PROFESSIONNEL
                 </p>
-                <p className="font-sans text-sm font-semibold text-on-surface group-hover:text-primary transition-colors">
+                <p className="font-sans text-sm font-semibold text-on-surface group-hover:text-primary transition-colors break-all">
                   emmanuellebouma8@gmail.com
                 </p>
               </div>
@@ -341,10 +341,10 @@ export default function Contact() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <div className="w-11 h-11 rounded border border-border-subtle flex items-center justify-center group-hover:bg-[#25D366] group-hover:text-white group-hover:border-[#25D366] transition-all duration-300">
+              <div className="w-11 h-11 shrink-0 rounded border border-border-subtle flex items-center justify-center group-hover:bg-[#25D366] group-hover:text-white group-hover:border-[#25D366] transition-all duration-300">
                 <span className="material-symbols-outlined text-sm">chat</span>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="font-sans text-[8px] font-bold text-text-secondary tracking-wider uppercase">
                   WHATSAPP PRIORITAIRE
                 </p>
@@ -357,9 +357,9 @@ export default function Contact() {
         </div>
 
         {/* Formulaire de contact */}
-        <div className="lg:col-span-7 bg-white p-10 md:p-14 rounded-lg border border-border-subtle shadow-sm reveal-item delay-200">
-          <form className="space-y-10" onSubmit={handleSubmit}>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div className="lg:col-span-7 bg-white p-6 sm:p-10 md:p-14 rounded-lg border border-border-subtle shadow-sm min-w-0 reveal-item delay-200">
+          <form className="space-y-8 md:space-y-10" onSubmit={handleSubmit}>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
               <div className="space-y-2">
                 <label
                   htmlFor="contact-name"
@@ -428,7 +428,7 @@ export default function Contact() {
                   required
                   type="tel"
                   placeholder="07 00 00 00 00"
-                  className="flex-1 bg-transparent border-b border-border-subtle focus:border-primary rounded-none py-3 text-sm transition-all outline-none"
+                  className="flex-1 min-w-0 w-full bg-transparent border-b border-border-subtle focus:border-primary rounded-none py-3 text-sm transition-all outline-none"
                 />
               </div>
             </div>

@@ -28,6 +28,7 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+    overflow-x: clip;
   }
   body {
     @apply bg-background text-on-surface font-body-lg overflow-x-clip selection:bg-primary selection:text-white;
