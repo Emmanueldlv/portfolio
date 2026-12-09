@@ -27,9 +27,10 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-background text-on-surface font-body-lg overflow-x-hidden selection:bg-primary selection:text-white;
+    @apply bg-background text-on-surface font-body-lg overflow-x-clip selection:bg-primary selection:text-white;
   }
 }
 

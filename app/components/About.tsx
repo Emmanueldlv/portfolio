@@ -18,7 +18,7 @@ export default function About() {
           <div className="lg:col-span-2 bento-card p-10 md:p-16 rounded-xl flex flex-col justify-between min-h-[380px] reveal-from-left delay-100">
             <div>
               <p className="font-sans text-[9px] uppercase font-bold tracking-widest text-text-secondary mb-4">
-                FABRICE NGOUNGOULOU
+                LEBOUMA LEGNIMA Emmanuel
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl text-on-surface leading-tight font-normal">
                 Concepteur d&apos;architectures logicielles scalables et d&apos;interfaces haute performance.

@@ -12,12 +12,12 @@ const educationHistory = [
     status: "En cours",
     description:
       "Conception et développement d'architectures applicatives modernes, gestion de bases de données relationnelles, administration systèmes & réseaux et ingénierie logicielle.",
-    highlights: ["Spring Boot", "Angular / Next.js", "Bases de données", "Systèmes & Réseaux"],
+    highlights: ["Angular / Next.js", "Spring Boot", "Bases de données", "Systèmes & Réseaux"],
   },
   {
     id: "baoumar",
     degree: "Baccalauréat Scientifique — Série D",
-    school: "Lycée Ba Oumar",
+    school: "Lycée  THURIAF BANTSANTSA",
     period: "OCT. 2022 – JUIN 2023",
     status: "Obtenu",
     description:
@@ -28,18 +28,18 @@ const educationHistory = [
 
 function handleDownload() {
   // Le chemin commence directement après le dossier "public"
-  const filePath = "/CV_Fabrice_Ngoungoulou_Stage_Dev_V2.pdf";
+  const filePath = encodeURI("/Cv LEBOUMA LEGNIMA Emmanuel.pdf");
 
   const link = document.createElement("a");
   link.href = filePath;
 
   // Le nom sous lequel le recruteur verra le fichier téléchargé
-  link.setAttribute("download", "CV_Fabrice_Ngoungoulou_Dev.pdf");
+  link.setAttribute("download", "Cv LEBOUMA LEGNIMA Emmanuel.pdf");
 
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
-};
+}
 
 function InfoBlock() {
   return (

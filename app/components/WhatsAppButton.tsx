@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function WhatsAppButton() {
   return (
     <Link
-      href="https://wa.me/24174031774"
+      href="https://wa.me/24166987370"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contacter sur WhatsApp"

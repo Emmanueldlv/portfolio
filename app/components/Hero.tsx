@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import AnchorLink from "./AnchorLink";
 import Reveal from "./Reveal";
 
 export default function Hero() {
@@ -16,23 +16,23 @@ export default function Hero() {
           </h1>
 
           <p className="text-text-secondary max-w-xl font-sans text-base md:text-lg leading-relaxed font-light text-justify reveal-from-left delay-200">
-            Je m&apos;appelle <strong>Fabrice NGOUNGOULOU</strong>, <strong>Développeur Fullstack & Concepteur Produit</strong>. Je conçois des architectures haute performance et des solutions web sur mesure, taillées pour captiver vos utilisateurs et booster vos revenus.
+            Je m&apos;appelle <strong className="font-bold text-on-surface">LEBOUMA LEGNIMA Emmanuel</strong>, <strong className="font-bold text-on-surface">Développeur Fullstack, Designer &amp; Administrateur Systèmes</strong>. De la conception visuelle à l&apos;architecture technique, je bâtis des solutions web sur mesure, esthétiques et sécurisées pour captiver vos utilisateurs et accélérer votre croissance.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 pt-2 reveal-from-bottom delay-300">
-            <Link
+            <AnchorLink
               className="px-7 py-4 bg-on-surface text-background text-xs font-bold uppercase tracking-wider rounded hover:bg-primary hover:text-white transition-all shadow-md shadow-on-surface/5"
               href="#contact"
             >
               Démarrer un projet
-            </Link>
+            </AnchorLink>
 
-            <Link
+            <AnchorLink
               className="px-7 py-4 border border-on-surface/30 text-on-surface text-xs font-bold uppercase tracking-wider rounded hover:bg-surface-muted transition-all"
               href="#projects"
             >
               Consulter mes réalisations
-            </Link>
+            </AnchorLink>
           </div>
         </div>
 
@@ -40,10 +40,10 @@ export default function Hero() {
           <div className="relative w-full max-w-[420px] aspect-[4/5] bg-surface rounded-lg p-3 border border-border-subtle shadow-lg reveal-from-right delay-200">
             <div className="absolute inset-4 border border-border-subtle/40 rounded z-30 pointer-events-none" />
             <Image
-              src="/moi.JPG"
+              src="/profil-emmanuel.jpg"
               alt="Portrait"
               fill
-              className="object-cover rounded grayscale-0 contrast-100 lg:grayscale lg:contrast-115 lg:hover:grayscale-0 transition-all duration-1000 ease-out"
+              className="object-cover object-[50%_82%] rounded grayscale-0 contrast-100 lg:grayscale lg:contrast-115 lg:hover:grayscale-0 transition-all duration-1000 ease-out"
             />
 
             <div className="absolute -top-3 right-8 bg-background border border-border-subtle px-3 py-1.5 rounded shadow-sm z-30">

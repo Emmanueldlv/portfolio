@@ -55,12 +55,20 @@ export const projects: Project[] = [
     statLabel: "GAIN EN VISIBILITÉ",
   },
   {
-    href: "",
-    image: "/gesta.png",
+    href: "https://lled.infinityfree.me/index.php",
+    image: "/lled.jpg",
     category: "APPLICATION WEB ·",
-    title: "GABON TELECOM",
-    description:"",
-    statLabel: "GESTION DE STAGE",
+    title: "LLED",
+    description: "",
+    statLabel: "ESPACE PRIVÉ & MÉMOIRES",
+  },
+  {
+    href: "https://voiture-loc.infinityfree.me/?i=3",
+    image: "/locacars.jpg",
+    category: "APPLICATION WEB ·",
+    title: "LOCACARS",
+    description: "",
+    statLabel: "LOCATION DE VÉHICULES",
   },
 ];
 

@@ -3,12 +3,14 @@ import "./globals.css";
 import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "skydev | Fullstack Dev",
+  title: "LLED_DEV | Fullstack Dev",
   description: "Développeur Fullstack. Architectures robustes et applications web optimisées.",
   icons: {
     icon: [
-      { url: '/ong.png', sizes: '', type: 'image/png' },
+      { url: '/favicon-lled.png', sizes: '128x128', type: 'image/png' },
     ],
+    shortcut: '/favicon-lled.png',
+    apple: '/favicon-lled.png',
   }
 }
 

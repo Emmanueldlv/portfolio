@@ -275,7 +275,10 @@ export default function Contact() {
       });
 
       if (!res.ok) {
-        throw new Error("Une erreur est survenue lors de l'envoi.");
+        const data = await res.json().catch(() => null);
+        throw new Error(
+          data?.message || "Une erreur est survenue lors de l'envoi."
+        );
       }
 
       toast.success("Demande envoyée avec succès ! Réponse sous 24h.");
@@ -315,7 +318,7 @@ export default function Contact() {
           <div className="reveal-action space-y-6 pt-4 border-t border-border-subtle/80 max-w-sm">
             <Link
               className="flex items-center gap-5 group cursor-pointer"
-              href="mailto:yacoubahjunior76@gmail.com"
+              href="mailto:emmanuellebouma8@gmail.com"
             >
               <div className="w-11 h-11 rounded border border-border-subtle flex items-center justify-center group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-all duration-300">
                 <span className="material-symbols-outlined text-sm pointer-events-none">
@@ -327,14 +330,14 @@ export default function Contact() {
                   EMAIL PROFESSIONNEL
                 </p>
                 <p className="font-sans text-sm font-semibold text-on-surface group-hover:text-primary transition-colors">
-                  yacoubahjunior76@gmail.com
+                  emmanuellebouma8@gmail.com
                 </p>
               </div>
             </Link>
 
             <Link
               className="flex items-center gap-5 group"
-              href="https://wa.me/24174031774"
+              href="https://wa.me/24166987370"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -346,7 +349,7 @@ export default function Contact() {
                   WHATSAPP PRIORITAIRE
                 </p>
                 <p className="font-sans text-sm font-semibold text-on-surface group-hover:text-[#25D366] transition-colors">
-                  +241 74 03 17 74
+                  +241 66 98 73 70
                 </p>
               </div>
             </Link>
